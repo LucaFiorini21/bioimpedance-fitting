@@ -1,0 +1,48 @@
+
+=================== Fricke_large (Fricke) ===================
+f < 500000 Hz (100 punti), exitflag = 1, fminsearch lanciato 2 volte, E = 6.5783e+03
+residuo RMS relativo |Z_mod - Z_mis|/|Z_mis| = 0.21 %
+
+               Rinf [Ohm]     R0 [Ohm]      tau [s]
+iniziali  :          2000         8000        0.003
+fittati   :          4941         9874     0.002006
+veri      :          5000        1e+04        0.002
+err. rel. :        0.0117      0.01256     0.003076
+
+                 R1 [Ohm]     R2 [Ohm]        C [F]
+fittati   :          9892         9874    1.015e-07
+veri      :         1e+04        1e+04        1e-07
+err. rel. :       0.01085      0.01256      0.01496
+f_c = 1/(2*pi*tau): fit 79.33 Hz, nominale 79.58 Hz
+
+>> tutti gli errori relativi <= 0.10
+
+=================== Fricke_small (Fricke) ===================
+f < 100000 Hz (70 punti), exitflag = 1, fminsearch lanciato 2 volte, E = 4.6525e+01
+residuo RMS relativo |Z_mod - Z_mis|/|Z_mis| = 0.73 %
+
+               Rinf [Ohm]     R0 [Ohm]      tau [s]
+iniziali  :            20           80        3e-05
+fittati   :         53.39        102.3    2.056e-05
+veri      :            50          100        2e-05
+err. rel. :       0.06774      0.02298       0.0282
+
+                 R1 [Ohm]     R2 [Ohm]        C [F]
+fittati   :         111.7        102.3    9.611e-08
+veri      :           100          100        1e-07
+err. rel. :        0.1166      0.02298      0.03887
+f_c = 1/(2*pi*tau): fit 7739 Hz, nominale 7958 Hz
+
+>> almeno un errore relativo > 0.10 (vedi report: peso della resistenza serie)
+
+=================== Banana (Cole-Cole) ===================
+V_app = 0.05 V, fit su 100 Hz <= f < 500000 Hz (61 punti)
+exitflag = 1, fminsearch lanciato 1 volte, E = 2.7082e+05
+
+                  Rinf [Ohm]     R0 [Ohm]      tau [s]        alpha
+iniziali     :         436.2         8066    9.107e-05       0.1000
+Cole-Cole    :         341.9         9027    7.576e-05       0.3521
+Fricke       :          1155         7567    6.672e-05          (0)
+f_c = 1/(2*pi*tau) (Cole-Cole) = 2101 Hz
+residuo RMS relativo: Cole-Cole 5.76 %, Fricke 50.58 % (E_Fricke/E_ColeCole = 55.7)
+FINE_ES10
